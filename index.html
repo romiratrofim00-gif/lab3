@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Course homepage - Heading hierarchy example</title>
+</head>
+<body>
+  <header>
+    <h1>My course homepage</h1>
+    <p>Optional tagline here.</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <main id="main-content">
+    <section>
+      <h2>About me / Course goals</h2>
+      <p>Trofim Romira, anul 1 la Facultatea de Informatică, și un obiectiv pentru acest curs ar fi să îmi dezvolt competențele în domeniul web design.</p>
+    </section>
+    <section>
+      <h2>Photo</h2>
+      <img src="imagini/image.jpg" alt="Describe your image">
+    </section>
+    <table border="1">
+    <thead>
+        <tr>
+            <th scope="col" colspan="3">Personal Skills</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th scope="row" rowspan="3">Programming</th>
+            <td>Python</td>
+            <td>JavaScript</td>
+        </tr>
+        <tr>
+            <td>C/C++</td>
+            <td>SQL</td>
+        </tr>
+        <tr>
+            <td>Java</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <th scope="row" rowspan="4">Design</th>
+            <td colspan="2">Figma</td>
+        </tr>
+        <tr>
+            <td colspan="2">Illustrator</td>
+        </tr>
+        <tr>
+            <td colspan="2">Photoshop</td>
+        </tr>
+        <tr>
+            <td colspan="2">UI/UX</td>
+        </tr>
+        <tr>
+            <th scope="row">Other</th>
+            <td colspan="2">Git</td>
+        </tr>
+    </tbody>
+</table>
+
+<table border="1">
+    <caption>Overview of my Personal Projects Portfolio</caption>
+    
+    <thead>
+        <tr>
+            <th scope="col">Project Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">Technologies</th>
+            <th scope="col">Difficulty</th>
+            <th scope="col">Link</th>
+            <th scope="col">Year (ETC)</th>
+        </tr>
+    </thead>
+    
+    <tbody>
+        <tr>
+            <th scope="row" rowspan="2">E-commerce App</th>
+            <td>A fully functional online shopping platform.</td>
+            <td>
+                <ul>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>MongoDB</li>
+                </ul>
+            </td>
+            <td>
+                <select>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high" selected>High</option>
+                </select>
+            </td>
+            <td><a href="https://github.com/username/ecommerce" target="_blank">GitHub Repo</a></td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td colspan="5"><em>Note: This project is currently in beta testing phase.</em></td>
+        </tr>
+
+        <tr>
+            <th scope="row">Personal Portfolio</th>
+            <td>My responsive personal resume website.</td>
+            <td>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                </ul>
+            </td>
+            <td>
+                <select>
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </td>
+            <td><a href="https://github.com/username/portfolio" target="_blank">Live Demo</a></td>
+            <td>2026</td>
+        </tr>
+    </tbody>
+</table>
+  </main>
+  <footer>
+    <p>Trofim Romira · Web Design · Semestrul 2</p>
+  </footer>
+</body>
+</html>

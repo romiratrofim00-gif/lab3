@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+<nav aria-label="Main navigation">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+    <main id="main-content">
+        <h1>Contact form</h1>
+        
+        <section>
+            <form method="post" action="#" aria-label="Contact form">
+                
+                <fieldset>
+                    <legend>Your details</legend>
+                    
+                    <div>
+                        <label for="name">Full Name (required)</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div>
+                        <label for="email">Email (required)</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div>
+                        <label for="phone">Phone (optional)</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your message</legend>
+                    
+                    <div>
+                        <label for="subject">Subject (required)</label>
+                        <input type="text" id="subject" name="subject" required aria-describedby="subject-hint">
+                        <p id="subject-hint" class="form-hint" style="font-size: 0.9em; color: #555;">e.g. Lab 2, schedule, grading</p>
+                    </div>
+                    
+                    <div>
+                        <label for="msg">Message (required)</label>
+                        <textarea id="msg" name="message" rows="5" required></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>How did you hear about us? </legend>
+                    
+                    <div>
+                        <input type="radio" id="hear-course" name="hear" value="course" required>
+                        <label for="hear-course">Course / University</label>
+                    </div>
+                    
+                    <div>
+                        <input type="radio" id="hear-search" name="hear" value="search">
+                        <label for="hear-search">Search / web</label>
+                    </div>
+                    
+                    <div>
+                        <input type="radio" id="hear-other" name="hear" value="other">
+                        <label for="hear-other">Other</label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+        <table border="1">
+  <caption>Prezentare generală a mesajelor primite prin formularul de contact.</caption>
+  
+  <thead>
+    <tr>
+      <th scope="col">ID</th>
+      <th scope="col">Nume</th>
+      <th scope="col">Email</th>
+      <th scope="col">Mesaj</th>
+      <th scope="col">Dată</th>
+      <th scope="col">Prioritate</th>
+    </tr>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <th scope="row">01</th>
+      <td rowspan="2">Jane Doe</td>
+      <td rowspan="2"><a href="mailto:jane.doe@example.com">jane.doe@example.com</a></td>
+      <td>Salut! Am o întrebare despre cursuri.</td>
+      <td>10 Mar 2026</td>
+      <td>
+          <input type="checkbox">
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">02</th>
+      <td>Am găsit ce am vrut. Mulțumesc!</td>
+      <td>11 Mar 2026</td>
+      <td>
+          <input type="checkbox">
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">03</th>
+      <td>John Smith</td>
+      <td><a href="mailto:jsmith@example.com">jsmith@example.com</a></td>
+      <td>M-a ajutat extrem de mult cursul vostru.</td>
+      <td>13 Mar 2026</td>
+      <td>
+        <input type="checkbox" checked> 
+      </td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr>
+      <td colspan="5">Total mesaje afișate:</td>
+      <td>3</td>
+    </tr>
+  </tfoot>
+</table>
+      
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lab Project</p>
+    </footer>
+
+</body>
+</html>
